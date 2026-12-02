@@ -6,7 +6,7 @@
 // License: CC0 1.0 (public domain): use it as you like
 
 /* [Text] */
-// The word
+// The words
 name = "Meshloom";
 
 // @mode: dialog
